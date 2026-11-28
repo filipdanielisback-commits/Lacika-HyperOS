@@ -1,0 +1,33 @@
+# Android / Soong build output
+out/
+
+# Build caches and generated files
+.cache/
+ccache/
+.gradle/
+build/
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Local machine configuration
+local.properties
+*.local
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Signing material — never commit private keys
+*.pk8
+*.pem
+*.p12
+*.keystore
+*.jks
+
+# Temporary archives
+*.zip.tmp
